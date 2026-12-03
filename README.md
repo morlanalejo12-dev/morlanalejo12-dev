@@ -1,24 +1,17 @@
-<p align="center">
-  <img src="logo-wordmark.svg" alt="cinema·forge" width="420">
-</p>
+# <img src="avatar-alejo.png" width="44" height="44" alt=""> Alejo
 
-## Hi, I'm Alejo 👋
+I build camera-planning tools for Blender. I use simple 3D scenes to work out where a subject should be, how the camera should move and when a shot should cut before generating the final video.
 
-I build AI video pipelines: **Blender lays out the camera, staging and timing; AI video models paint
-the look.** I care about the boring parts that make the result reliable: frame-by-frame checks,
-reproducible scenes, prompts written for the model, and no credits spent on a broken shot.
+## Featured project
 
-### Featured
+<a href="https://github.com/morlanalejo12-dev/blender-cinema-forge"><img src="logo-wordmark.svg" width="370" alt="Blender Cinema Forge"></a>
 
-**[blender-cinema-forge](https://github.com/morlanalejo12-dev/blender-cinema-forge)** — a Claude Code
-skill that turns an idea or your own 3D model into a checked Blender blockout, reference sheets and a
-Seedance 2.5 prompt. Camera rig with subject-anchored beats, a blockout kit, frame-by-frame camera
-checks, one-file project kits, CI on Blender 4.2 / 4.5 / 5.2 and Windows.
+Blender Cinema Forge turns a scene into the images, masks and motion guides a video model can use. Its Python tools run locally, and the Claude Code workflow uses the same scripts.
 
-| CALVING | ASCENT | RETAKE |
-| --- | --- | --- |
-| 15 s, one shot: a kayaker surfs the wave of a collapsing glacier | 30 s, one shot: a rocket launch from the pad to stage separation | 30 s, seven cuts: a last-second bombsite retake |
+| Film | What to look for |
+| --- | --- |
+| [CALVING](https://github.com/morlanalejo12-dev/blender-cinema-forge/blob/main/showcase/calving/before-after.mp4) | A 15-second continuous shot follows a kayak along a glacier. Compare the framing in the Blender preview with the generated footage. |
+| [ASCENT](https://github.com/morlanalejo12-dev/blender-cinema-forge/blob/main/showcase/ascent/before-after.mp4) | A 33-second launch sequence. The first 21 seconds follow the preview, then the video continues from a prompt. |
+| [RETAKE](https://github.com/morlanalejo12-dev/blender-cinema-forge/blob/main/showcase/retake/before-after.mp4) | Seven shots in 30 seconds. The paired views show how the edit changes point of view. |
 
-### Tools
-
-Blender · Python · bpy · ffmpeg · Claude Code · MCP · Seedance · Higgsfield · Kling
+[Project overview](https://morlanalejo12-dev.github.io/blender-cinema-forge/) · [Source and setup](https://github.com/morlanalejo12-dev/blender-cinema-forge) · [Production notes](https://github.com/morlanalejo12-dev/blender-cinema-forge/tree/main/showcase)
